@@ -4,6 +4,7 @@
 #include <linux/proc_fs.h>
 #include <linux/uaccess.h>
 #include <linux/ktime.h>
+#include <linux/printk.h>
 
 static struct proc_dir_entry *proc_file;
 
